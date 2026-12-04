@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms biopass_reentrancy_blocked
+#print axioms biopass_underpaid_rejected
+#print axioms biopass_zero_owner_rejected
+#print axioms biopass_mint_preserves_cap
+#print axioms biopass_mint_conserves_supply_diff
+end LeanVerify
